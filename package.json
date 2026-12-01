@@ -1,0 +1,10 @@
+{
+  "name": "codepulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CodePulse - Personal DSA Practice Platform",
+  "scripts": {
+    "dev": "node start-dev.js",
+    "build": "npm --prefix frontend run build"
+  }
+}
